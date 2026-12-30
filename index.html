@@ -1,65 +1,110 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>My Portfolio</title>
-        <link rel="stylesheet" href="style.css">
-        <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
-    </head>
-    <body>
-        <nav>
-    <h2>Somya</h2>
-    <ul>
-        <li><a href="#home">Home</a></li>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Somya Choukse, B.Tech CSE student specializing in Data Science.">
+  <title>Somya Choukse | Data Science Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">SC<span>.</span></a>
+      <ul>
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
-    </ul>
+      </ul>
     </nav>
+  </header>
 
-    <section class="hero" id="home">
-        <h1>Hello, I'm Somya 👋</h1>
-        <p>Aspiring Developer | Learning step by step</p>
-        <button>View My Work</button>
-    </section>
-    
-    <section class="about" id="about">
-        <h2>About me</h2>
-        <p> I am first year Btech student | learning everything step by step </p>
-    </section>
-
-    <section class="skills" id="skills">
-        <h2>My Skills</h2>
-        <p>HTML</p>
-        <p>CSS</p>
-        <p>Python</p>
-        <p>C</p>
-        <P>C++</P>
+  <main>
+    <section class="hero container" id="home">
+      <p class="eyebrow">B.TECH CSE · DATA SCIENCE</p>
+      <h1>Hi, I'm <span>Somya Choukse.</span></h1>
+      <h2>Learning to turn data into useful insights.</h2>
+      <p class="hero-copy">I’m a Computer Science undergraduate exploring data analytics, Python and problem-solving through hands-on projects.</p>
+      <div class="actions">
+        <a class="button primary" href="#projects">Explore my projects</a>
+        <a class="button secondary" href="https://github.com/somyachoukse15" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a>
+      </div>
+      <div class="hero-note"><span class="dot"></span> Currently learning Python, data analysis and SQL</div>
     </section>
 
-    <!-- PROJECTS SECTION -->
-<section class="projects" id="projects">
-    <h2>My Projects</h2>
+    <section class="section container" id="about">
+      <p class="eyebrow">01 / ABOUT</p>
+      <h2 class="section-title">A curious learner, building one project at a time.</h2>
+      <p class="section-copy">I’m pursuing a B.Tech in Computer Science and Engineering with a specialization in Data Science at Shri Vaishnav Vidyapeeth Vishwavidyalaya, Indore. I enjoy learning by building practical projects and improving them through feedback. My current focus is strengthening my programming fundamentals and developing a foundation in data analytics.</p>
+      <div class="info-grid">
+        <div class="info-card"><span>Education</span><strong>B.Tech CSE – Data Science</strong></div>
+        <div class="info-card"><span>University</span><strong>SVVV, Indore</strong></div>
+        <div class="info-card"><span>Career interest</span><strong>Data Analytics</strong></div>
+      </div>
+    </section>
 
-    <div class="project-container">
-        <div class="project-card">
-            <h3>Profile Card</h3>
-            <p>My first HTML & CSS project</p>
+    <section class="section alt-section" id="skills">
+      <div class="container">
+        <p class="eyebrow">02 / SKILLS</p>
+        <h2 class="section-title">Tools I'm working with</h2>
+        <p class="section-copy">A growing toolkit. I’m continuing to practise and deepen these skills.</p>
+        <div class="skill-groups">
+          <div class="skill-card"><h3>Programming</h3><div class="tags"><span>Python</span><span>C++</span></div></div>
+          <div class="skill-card"><h3>Web fundamentals</h3><div class="tags"><span>HTML</span><span>CSS</span></div></div>
+          <div class="skill-card"><h3>Data & analytics</h3><div class="tags"><span>IBM Cognos Analytics</span><span>Data Visualization</span><span>Learning SQL</span></div></div>
+          <div class="skill-card"><h3>Tools</h3><div class="tags"><span>Git</span><span>GitHub</span><span>VS Code</span></div></div>
         </div>
+      </div>
+    </section>
 
-        <div class="project-card">
-            <h3>Portfolio Website</h3>
-            <p>This website you are viewing</p>
+    <section class="section container" id="projects">
+      <p class="eyebrow">03 / PROJECTS</p>
+      <h2 class="section-title">Things I've built</h2>
+      <p class="section-copy">A selection of academic and practice projects. More projects will be added as I learn.</p>
+      <div class="project-grid">
+        <article class="project-card featured">
+          <p class="project-type">DATA VISUALIZATION · IBM COGNOS</p>
+          <h3>YouTube Channel Analytics</h3>
+          <p>A team dashboard project exploring channel performance metrics, audience distribution and video engagement using IBM Cognos Analytics.</p>
+          <a href="https://github.com/somyachoukse15/Youtube-channel-analytics-using-IBM-cognos" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
+        </article>
+        <article class="project-card">
+          <p class="project-type">PYTHON · CRUD</p>
+          <h3>Student Management System</h3>
+          <p>A command-line application for adding, viewing, searching and managing student records.</p>
+          <a href="https://github.com/somyachoukse15/Student-Management-System" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
+        </article>
+        <article class="project-card">
+          <p class="project-type">PYTHON · CRUD</p>
+          <h3>Inventory Management System</h3>
+          <p>A beginner-friendly application for maintaining product records and tracking inventory.</p>
+          <a href="https://github.com/somyachoukse15/Inventory-Management-System" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
+        </article>
+        <article class="project-card">
+          <p class="project-type">HTML · CSS</p>
+          <h3>Profile Card</h3>
+          <p>A simple responsive profile-card project built while practising front-end fundamentals.</p>
+          <a href="https://github.com/somyachoukse15/Profile-Card" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <p class="eyebrow">04 / CONTACT</p>
+        <h2 class="section-title">Let's connect.</h2>
+        <p class="section-copy">I'm open to learning opportunities, collaboration and feedback on my projects.</p>
+        <div class="actions">
+          <a class="button primary" href="mailto:somyachoukse333@gmail.com">Send me an email</a>
+          <a class="button secondary" href="https://github.com/somyachoukse15" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         </div>
-    </div>
-</section>
-
-<!-- CONTACT SECTION -->
-<section class="contact" id="contact">
-    <h2>Contact Me</h2>
-    <p>Email: somyachoukse333@gmail.com</p>
-    <p>Phone: 9302992196</p>
-</section>
-
-    </body>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><p>© 2026 Somya Choukse · Built with HTML & CSS</p></footer>
+</body>
 </html>
