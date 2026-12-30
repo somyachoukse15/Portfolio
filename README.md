@@ -1,21 +1,44 @@
-# My Portfolio Website
+# Somya Choukse — Portfolio
 
-This is my beginner portfolio website created using HTML and CSS.
+A personal portfolio website introducing my learning journey as a B.Tech Computer Science student specializing in Data Science.
 
-## Features
-- Multiple sections (Home, About, Skills, Projects, Contact)
-- Smooth scrolling navigation
-- Simple and clean design
+## About
 
-## Technologies Used
-- HTML
-- CSS
+I am pursuing B.Tech CSE (Data Science) at Shri Vaishnav Vidyapeeth Vishwavidyalaya, Indore. I am currently strengthening my programming fundamentals and exploring data analytics through practical projects.
 
-## What I Learned
-- Structuring a webpage using sections
-- Styling using CSS
-- Flexbox for layout
-- Linking sections using navbar
+## Website sections
 
-## Live Website
-(Add your GitHub Pages link here)
+- Introduction and current learning focus
+- Education and interests
+- Technical skills and tools
+- Selected programming and data-visualization projects
+- Contact links
+
+## Built with
+
+- HTML5
+- CSS3
+- Google Fonts
+
+## Run locally
+
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/somyachoukse15/Portfolio.git
+   ```
+2. Open the `index.html` file in your browser.
+
+## Featured projects
+
+- [YouTube Channel Analytics — IBM Cognos](https://github.com/somyachoukse15/Youtube-channel-analytics-using-IBM-cognos)
+- [Student Management System](https://github.com/somyachoukse15/Student-Management-System)
+- [Inventory Management System](https://github.com/somyachoukse15/Inventory-Management-System)
+
+## Contact
+
+- GitHub: [@somyachoukse15](https://github.com/somyachoukse15)
+- Email: somyachoukse333@gmail.com
+
+---
+
+This portfolio is a work in progress and will evolve as I build and learn.
